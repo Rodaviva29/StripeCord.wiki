@@ -4,17 +4,28 @@
 - **MongoDB Atlas Account** (free)
 - **npm:** v6.0.0 or higher
 
-- **pm2:** Optional. (JS manager)
+- **pm2:** Optional but recommended. (JS manager)
 
 ## Installation
 
 1. Clone the repository: `git clone https://github.com/Rodaviva29/StripeCord.git`
-2. Install all dependencies: `npm install`
+2. Install all dependencies: `npm install`.
 3. Change the file `.env.example` to `.env`.
 4. Configure the necessary environment variables in `.env`.
 
-6. Start the application: `npm start` or check 7.
-7. If you are using pm2 as JS manager, you can use `pm2 start index.js --name name_of_your_choice` instead.
+5. Start the application: `npm start` or check 7.
+6. If you are using pm2 as JS manager, you can use `pm2 start index.js --name name_of_your_choice` instead.
+
+Some important commands to be ready to go with pm2: pm2 logs/list/start/stop/restart <name_of_your_choice>.
+Also you can simple install pm2 with the command: `npm install pm2 -g`.
+
+
+## Discord Setup
+
+It's critical that you add Privileged Gateway Intents in https://discord.com/developers/applications/.
+To add to your server: https://discordapi.com/permissions.html#1095216660479
+
+When you create a new bot in discord developers it comes with public bot per default, I advise you to disable that.
 
 ## Mongo DB Atlas Setup
 
