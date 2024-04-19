@@ -13,7 +13,7 @@
 3. Change the file `.env.example` to `.env`.
 4. Configure the necessary environment variables in `.env`.
 
-5. Start the application: `npm start` or check 7.
+5. Start the application: `npm start` or check 6.
 6. If you are using pm2 as JS manager, you can use `pm2 start index.js --name name_of_your_choice` instead.
 
 Some important commands to be ready to go with pm2: pm2 logs/list/start/stop/restart <name_of_your_choice>.
