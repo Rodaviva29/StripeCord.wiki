@@ -49,7 +49,9 @@ Also you can simple install pm2 with the command: `npm install pm2 -g`.
 ## 🗄️ Mongo DB Setup
 
 StripeCord storage the discordId, email, plans and the date of the last sync for the customers linked.
-> Skip this process if you already know how to configure a DB correctly. This section was made for Mongo DB Cloud Hosted version (Atlas).
+> Skip this process if you already know how to configure a DB correctly.
+> This section was made for Mongo DB Cloud Hosted version (Atlas).
+
 
 1. **Create a MongoDB Atlas Account:**
    - Sign up for a [free MongoDB Atlas account](https://www.mongodb.com/en/cloud/atlas/register).
