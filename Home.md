@@ -5,39 +5,6 @@
 - **MongoDB**: You can go self-hosted or cloud based with a free tier.
 - **pm2 (Optional, Recommended):** Process manager for Node.js applications
 
-## 🚀 Installation
-
-1. **Clone repository:**
-   ```bash
-   git clone https://github.com/Rodaviva29/StripeCord.git
-   cd StripeCord
-   ```
-
-2. **Install all dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Rename environment file:**
-   ```bash
-   mv .env.example .env
-   ```
-
-4. **Configure the environment variables** in `.env` & plans.js (if applicable) — check [here](https://github.com/Rodaviva29/StripeCord/wiki/Settings) to more information.
-
-5. **Start the discord bot (or use pm2 below, recommended):**
-   ```bash
-   npm start or node index.js
-   ```
-
-6. **Start the discord bot with pm2 (skip if you follow step 5):**
-   ```bash
-   pm2 start index.js --name name_of_your_choice
-   ```
-
-Some important commands to be ready to go with pm2: pm2 logs/list/start/stop/restart <name_of_your_choice>.
-Also you can simple install pm2 with the command: `npm install pm2 -g`.
-
 ## 🛠️ Discord Setup
 
 1. Enable Privileged Gateway Intents in your bot’s settings: https://discord.com/developers/applications/.
@@ -102,3 +69,36 @@ StripeCord storage the discordId, email, plans and the date of the last sync for
    - Ensure you're using the latest Stripe API version, default is old.
    - Navigate to "Developers" > "API keys" and confirm the version.
    - If the current one is not up to date, update to the latest version.
+
+## 🚀 Installation
+
+1. **Clone repository:**
+   ```bash
+   git clone https://github.com/Rodaviva29/StripeCord.git
+   cd StripeCord
+   ```
+
+2. **Install all dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Rename environment file:**
+   ```bash
+   mv .env.example .env
+   ```
+
+4. **Configure the environment variables** in `.env` & plans.js (if applicable) — check [here](https://github.com/Rodaviva29/StripeCord/wiki/Settings) to more information.
+
+5. **Start the discord bot (or use pm2 below, recommended):**
+   ```bash
+   npm start or node index.js
+   ```
+
+6. **Start the discord bot with pm2 (skip if you follow step 5):**
+   ```bash
+   pm2 start index.js --name name_of_your_choice
+   ```
+
+Some important commands to be ready to go with pm2: pm2 logs/list/start/stop/restart <name_of_your_choice>.
+Also you can simple install pm2 with the command: `npm install pm2 -g`.
