@@ -2,7 +2,7 @@
 
 ## General Settings ⚙️
 
-- **`SUBSCRIPTION_NAME`**: Your Subscription Name used in bot messages.
+- `SUBSCRIPTION_NAME`: Your Subscription Name used in bot messages.
 
 - **`CHECK_HOURS`**: Time in hours that the function should run for checking subscription status.<br><br>
 
