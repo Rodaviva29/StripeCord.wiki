@@ -4,7 +4,7 @@
 
 - **`SUBSCRIPTION_NAME`**: Your Subscription Name used in bot messages.
 
-- **`CHECK_HOURS`**: Time in hours that the function should run for checking subscription status.<br>
+- **`CHECK_HOURS`**: Time in hours that the function should run for checking subscription status.<br><br>
 
 
 > ⚠️ This commands above only apply if you're running Stripe Cord V2.
@@ -29,7 +29,7 @@ Command names can be customized via `.env` variables.
 
 - **`COMMAND_NAME_ADMIN_DROP`**: The name of the command used by admins to delete users for the DB.
 
-- **`COMMAND_NAME_ADMIN_SYNC`**: The name of the command used by admins to force sync (permsCheck / and safetyCheck if enabled).<br>
+- **`COMMAND_NAME_ADMIN_SYNC`**: The name of the command used by admins to force sync (permsCheck / and safetyCheck if enabled).<br><br>
 
 > ⚠️ This commands above only apply if you're running Stripe Cord V2.
 
