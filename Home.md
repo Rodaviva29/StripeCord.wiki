@@ -1,11 +1,3 @@
-## Technical Requirements
-
-- **Node.js:** v18.0.0 or higher
-- **MongoDB Atlas Account** (free)
-- **npm:** v6.0.0 or higher
-
-- **pm2:** Optional but recommended. (JS manager)
-
 ## ⚙️ Technical Requirements
 
 - **Node.js:** v18.0.0+
