@@ -7,7 +7,7 @@
 - **`CHECK_HOURS`**: Time in hours that the function should run for checking subscription status.<br><br>
 
 
-> ⚠️ This commands above only apply if you're running Stripe Cord V2.
+> ⚠️ This settings above only apply if you're running Stripe Cord V2.
 
 - **`DEFAULT_LANGUAGE`**: Controls the language of the messages. Default, `en` — corresponding to `config/lang/en.js`.
 
