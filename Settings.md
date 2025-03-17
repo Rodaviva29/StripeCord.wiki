@@ -9,7 +9,7 @@
 
 > ⚠️ This commands above only apply if you're running Stripe Cord V2.
 
-- **`DEFAULT_LANGUAGE`**: Controls the language of the messages. The default is `en`, corresponding to `config/lang/en.js`.
+- **`DEFAULT_LANGUAGE`**: Controls the language of the messages. Default, `en` — corresponding to `config/lang/en.js`.
 
 - **`CHECK_STATUS`**: Controls whether roles are revoked when subscriptions are marked as `past_due` or any non-active status.
 
@@ -29,7 +29,7 @@ Command names can be customized via `.env` variables.
 
 - **`COMMAND_NAME_ADMIN_DROP`**: The name of the command used by admins to delete users for the DB.
 
-- **`COMMAND_NAME_ADMIN_SYNC`**: The name of the command used by admins to force sync (permsCheck / and safetyCheck if enabled).<br><br>
+- **`COMMAND_NAME_ADMIN_SYNC`**: The name of the command used by admins to force sync checks.<br><br>
 
 > ⚠️ This commands above only apply if you're running Stripe Cord V2.
 
