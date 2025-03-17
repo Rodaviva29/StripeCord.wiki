@@ -1,6 +1,6 @@
 # Environment (.env) Configuration
 
-## General Settings
+## General Settings ⚙️
 
 - **`SUBSCRIPTION_NAME`**: Your Subscription Name used in bot messages.
 
@@ -17,7 +17,7 @@
 
 ---
 
-### Optional Command Names
+### Optional Command Names 🔧
 
 Command names can be customized via `.env` variables.
 
@@ -41,7 +41,7 @@ Command names can be customized via `.env` variables.
 
 ---
 
-## MongoDB Configuration
+## MongoDB Configuration 🗄️
 
 - **`DATABASE_URL`**: Your MongoDB URL (e.g., `mongodb+srv://user:password@cluster.mongodb.net`).
 
@@ -51,7 +51,7 @@ Command names can be customized via `.env` variables.
 
 ---
 
-## Stripe Configuration
+## Stripe Configuration 💳
 
 - **`STRIPE_API_KEY`**: Your Stripe API Key.
 
@@ -61,7 +61,7 @@ Command names can be customized via `.env` variables.
 
 ---
 
-## Discord Configuration
+## Discord Configuration 💬
 
 - **`DISCORD_CLIENT_TOKEN`**: Your Discord Bot's token. [Check here where to get it](https://discord.com/developers/applications).
 
@@ -75,7 +75,7 @@ Command names can be customized via `.env` variables.
 
 ---
 
-## Multiple Roles/Plans Support
+## Multiple Roles/Plans Support 🎭
 
 > ⚠️ This system only applies if you're running Stripe Cord V2.
 
@@ -90,7 +90,7 @@ The `plans.js` file only needs to be configured if there is more than one role/p
     }
 ```
 
-## Language and Text files
+## Language and Text files 🌐
 
 > ⚠️ This system only applies if you're running Stripe Cord V2.
 
