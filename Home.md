@@ -1,9 +1,9 @@
 ## ⚙️ Technical Requirements
 
-- **Node.js:** v18.0.0+
-- **npm:** v6.0.0+
+- **Node.js:** v18.0.0 or up.
+- **npm:** v6.0.0 or up.
 - **MongoDB**: You can go self-hosted or cloud based with a free tier.
-- **pm2 (Optional, Recommended):** Process manager for Node.js applications
+- **pm2 (Optional, Recommended):** Process manager for Node.js applications.
 
 ## 🛠️ Discord Setup
 
