@@ -81,7 +81,7 @@ Command names can be customized via `.env` variables.
 
 The `plans.js` file only needs to be configured if there is more than one role/plan available in your configuration.
 
-Example configuration
+**Example configuration**:
 ```js
     planRoles: {
          'price_1AbCdEfGhIjKlMnOpQrStUvW': '123456789012345678', // Basic Tier
