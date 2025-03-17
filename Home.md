@@ -5,7 +5,7 @@
 - **MongoDB**: You can go self-hosted or cloud based with a free tier.
 - **pm2 (Optional, Recommended):** Process manager for Node.js applications
 
-# 🚀 Installation
+## 🚀 Installation
 
 1. **Clone repository:**
    ```bash
