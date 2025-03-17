@@ -70,7 +70,7 @@ StripeCord storage the discordId, email, plans and the date of the last sync for
    - Navigate to "Developers" > "API keys" and confirm the version.
    - If the current one is not up to date, update to the latest version.
 
-## 🚀 Installation
+## 🚀 Self Hosted Installation
 
 1. **Clone repository:**
    ```bash
@@ -109,4 +109,4 @@ Also you can simple install pm2 with the command: `npm install pm2 -g`.
 This is the easiest way possible to host this Discord bot. You can host StripeCord in [Discloud](https://discloud.com) for free.
 Check their docs / tutorial how to host in under 5 minutes your Discord bot, https://docs.discloud.com/en/suport/host.
 
-> Discloud, Discord Bot hosting offers a Free Tier with 100 MB RAM, 0.25 vCPU.
+> Discloud, Discord Bot hosting offers a Free Tier with 100 MB RAM, 0.25 vCPU. You'll still need to make a Mongo DB Atlas account to have a Cloud Hosted Database for free, you need to follow every step except Self Hosted installation method.
