@@ -11,7 +11,7 @@
 
 - **`DEFAULT_LANGUAGE`**: Controls the language of the messages. Default, `en` — corresponding to `config/lang/en.js`.
 
-- **`CHECK_STATUS`**: Controls whether roles are revoked when subscriptions are marked as `past_due` or any non-active status.
+- **`CHECK_STATUS`**: Controls whether roles are revoked when subscriptions are marked as `past_due` or any non-active.
 
 - **`SAFETY_CHECK_ENABLED`**: Enables or disables the safety check to remove roles from users not found in the database.
 
