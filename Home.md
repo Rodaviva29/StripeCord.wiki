@@ -40,23 +40,64 @@ Also you can simple install pm2 with the command: `npm install pm2 -g`.
 
 ## 🛠️ Discord Setup
 
-Enable Privileged Gateway Intents in your bot’s settings: https://discord.com/developers/applications/.
-Invite bot using: https://discordapi.com/permissions.html#1095216660479
+1. Enable Privileged Gateway Intents in your bot’s settings: https://discord.com/developers/applications/.
 
-Recommendation: Disable “Public Bot” for added security in your Developer Discord Bot Settings.
+2. Recommendation, but optional: Disable “Public Bot” for added security in your Developer Discord Bot Settings.
 
-## 🗄️ Mongo DB Atlas Setup
+3. Invite bot using: https://discordapi.com/permissions.html#1095216660479
 
-1. StripeCord storage 3 types of information in MongoDB (Atlas or not).
-2. E-mail, Discord User ID, or hadActiveSubscription (boolean).
-3. You can create a free cluster with Database name you choose in DATABASE_NAME in `.env`
-4. You will also need to create a Collection from a name you choose in DATABASE_COLLECTION_NAME in `.env`
-5. It's needed a Mongo DB Connection URL you can create a profile for that URL from `Database Access` tab.
-6. It's also recommended to limit Network Access for certain IPs (your server machine) in `Network Access` tab.
+## 🗄️ Mongo DB Setup
 
+StripeCord storage the discordId, email, plans and the date of the last sync for the customers linked.
+> Skip this process if you already know how to configure a DB correctly. This section was made for Mongo DB Cloud Hosted version (Atlas).
 
-## Stripe Configuration
+1. **Create a MongoDB Atlas Account:**
+   - Sign up for a [free MongoDB Atlas account](https://www.mongodb.com/en/cloud/atlas/register).
+   - Fill in the registration form with your information and click "Sign up".
 
-1. Firstly you should get a Stripe API Key from "Developers" Tab.
-2. You can generate a Stripe Restricted Key with the needed permissions (e.g view only)
-3. You probably need to change Stripe API version (default one is from 2019), go to latest.
+2. **Create a New Cluster:**
+   - After signing in, click "Build a Cluster".
+   - Choose the free tier and your preferred cloud provider and region.
+   - Click "Create Cluster" to get your free Database.
+   - Wait for the cluster to be created; this may take a few minutes.
+
+3. **Create a New Database:**
+   - Click in the cluster created and go to "Browse Collections"
+   - Click "Create Database" and choose a name of your choice, ex: discord.
+
+   - Copy the name of your new Database and insert into the `DATABASE_NAME`.
+   - You need to also insert into the `DATABASE_COLLECTION_NAME` the collection name of your choice, ex: stripe_customers.
+
+4. **Create a New Database User:**
+   - Navigate to the "Database Access" section.
+   - Click "Add New Database User".
+   - Enter a username and password.
+   - Assign the user "Read and write" privileges to the database created.
+
+5. **Configure Network Access:**
+   - Go to the "Network Access" section.
+   - Click "Add IP Address".
+
+   - Recommended: Allow access from your machine IP `xxx.xxx.xx.xx` — only if your machine IP is static.
+   - Not recommended: Allow access from anywhere, enter `0.0.0.0/0` — only if your machine IP is dynamic.
+
+6. **Connect to Your Cluster:**
+   - In the "Clusters" section, click "Connect".
+   - Choose "Connect to your application", "Drivers".
+   - Copy the connection string provided.
+   - Replace `<username>` and `<password>` with your database user's credentials.
+   - Replace `<dbname>` with your desired database name.
+
+   - Copy the edited string with your credentials and insert into the `DATABASE_URL`.
+
+## 💳 Stripe Configuration
+
+1. **Obtain a Stripe API Key:**
+   - After logging in, navigate to the "Developers" section.
+   - Under "API keys", obtain your secret key.
+   - For enhanced security, consider creating a restricted key with only the __viewing permissions of customers and subscriptions__.
+
+2. **Update API Version:**
+   - Ensure you're using the latest Stripe API version, default is old.
+   - Navigate to "Developers" > "API keys" and confirm the version.
+   - If the current one is not up to date, update to the latest version.
