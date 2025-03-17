@@ -102,3 +102,11 @@ StripeCord storage the discordId, email, plans and the date of the last sync for
 
 Some important commands to be ready to go with pm2: pm2 logs/list/start/stop/restart <name_of_your_choice>.
 Also you can simple install pm2 with the command: `npm install pm2 -g`.
+
+
+## 🚀 Cloud Hosted Installation
+
+This is the easiest way possible to host this Discord bot. You can host StripeCord in [Discloud](https://discloud.com) for free.
+Check their docs / tutorial how to host in under 5 minutes your Discord bot, https://docs.discloud.com/en/suport/host/bots/bot.
+
+> Discloud, Discord Bot hosting offers a Free Tier with 100 MB RAM, 0.25 vCPU.
