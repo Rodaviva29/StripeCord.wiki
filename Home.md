@@ -23,7 +23,7 @@
    mv .env.example .env
    ```
 
-4. Configure the environment variables in `.env` & plans.js (if applicable) — check [here](https://github.com/Rodaviva29/StripeCord/wiki/Settings) to more information.
+4. **Configure the environment variables** in `.env` & plans.js (if applicable) — check [here](https://github.com/Rodaviva29/StripeCord/wiki/Settings) to more information.
 
 5. **Start the discord bot (or use pm2 below, recommended):**
    ```bash
