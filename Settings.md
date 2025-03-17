@@ -61,7 +61,7 @@ Command names can be customized via `.env` variables.
 
 ---
 
-## Discord (Bot, Roles, Logs) Configuration
+## Discord Configuration
 
 - **`DISCORD_CLIENT_TOKEN`**: Your Discord Bot's token. [Check here where to get it](https://discord.com/developers/applications).
 
@@ -71,11 +71,11 @@ Command names can be customized via `.env` variables.
 
 - **`LOGS_CHANNEL_ID`**: The channel ID in your Discord guild where the bot sends admin logs.
 
-- **`PAYING_ROLE_ID`**: The role ID assigned to users with an active subscription.
+- **`PAYING_ROLE_ID`**: Role ID assigned to users with an active subscription, if you only have one role to assign (LEGACY).
 
 ---
 
-## config/plans.js File
+## Multiple Roles/Plans Support
 
 > ⚠️ This system only applies if you're running Stripe Cord V2.
 
@@ -90,7 +90,7 @@ The `plans.js` file only needs to be configured if there is more than one role/p
     }
 ```
 
-## config/lang/en.js File
+## Language and Text files
 
 > ⚠️ This system only applies if you're running Stripe Cord V2.
 
