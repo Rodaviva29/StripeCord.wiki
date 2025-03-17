@@ -41,7 +41,7 @@ Command names can be customized via `.env` variables.
 
 ---
 
-### MongoDB Configuration
+## MongoDB Configuration
 
 - **`DATABASE_URL`**: Your MongoDB URL (e.g., `mongodb+srv://user:password@cluster.mongodb.net`).
 
@@ -51,7 +51,7 @@ Command names can be customized via `.env` variables.
 
 ---
 
-### Stripe Configuration
+## Stripe Configuration
 
 - **`STRIPE_API_KEY`**: Your Stripe API Key.
 
@@ -61,7 +61,7 @@ Command names can be customized via `.env` variables.
 
 ---
 
-### Discord (Bot, Roles, Logs) Configuration
+## Discord (Bot, Roles, Logs) Configuration
 
 - **`DISCORD_CLIENT_TOKEN`**: Your Discord Bot's token. [Check here where to get it](https://discord.com/developers/applications).
 
