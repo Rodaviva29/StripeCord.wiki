@@ -7,7 +7,7 @@
 - `CHECK_HOURS`: Time in hours that the function should run for checking subscription status.<br><br>
 
 
-> ⚠️ This settings above only apply if you're running Stripe Cord V2.
+> ⚠️ This settings below only apply if you're running Stripe Cord V2.
 
 - `DEFAULT_LANGUAGE`: Controls the language of the messages. Default, `en` — corresponding to `config/lang/en.js`.
 
@@ -31,7 +31,7 @@ Command names can be customized via `.env` variables.
 
 - `COMMAND_NAME_ADMIN_SYNC`: The name of the command used by admins to force sync checks.<br><br>
 
-> ⚠️ This commands above only apply if you're running Stripe Cord V2.
+> ⚠️ This commands below only apply if you're running Stripe Cord V2.
 
 - `COMMAND_NAME_UNLINK`: Customizes the name of the `/unlink` command.
   
