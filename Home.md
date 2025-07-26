@@ -109,4 +109,4 @@ Also you can simple install pm2 with the command: `npm install pm2 -g`.
 This is the easiest way possible to host this Discord bot. You can host StripeCord in [Discloud](https://discloud.com) for free.
 Check their docs / tutorial how to host in under 5 minutes your Discord bot, https://docs.discloud.com/en/suport/host.
 
-> Discloud, Discord Bot hosting offers a Free Tier with 100 MB RAM, 0.25 vCPU. You'll still need to make a Mongo DB Atlas account to have a Cloud Hosted Database for free, you need to follow every step except Self Hosted installation method.
+> Discloud, Discord Bot hosting offers a Free Tier with 100 MB RAM, 0.25 vCPU, not sure if it's able to keep up with Free Tier, but you can try. You'll still need to make a Mongo DB Atlas account to have a Cloud Hosted Database for free, you need to follow every step except Self Hosted installation method.
